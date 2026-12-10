@@ -7,7 +7,7 @@ description: "The search_watermarks MCP tool finds watermarks already present in
 keywords: search_watermarks MCP tool, find watermarks in PDF, detect watermark AI agent, check if document watermarked
 productName: GroupDocs.Watermark MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

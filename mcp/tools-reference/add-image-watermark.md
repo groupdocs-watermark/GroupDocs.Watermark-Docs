@@ -7,7 +7,7 @@ description: "The add_image_watermark MCP tool adds an image watermark — logo,
 keywords: add_image_watermark MCP tool, logo watermark PDF AI, stamp image on document, brand documents agent
 productName: GroupDocs.Watermark MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

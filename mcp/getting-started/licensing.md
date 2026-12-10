@@ -114,8 +114,8 @@ Ask your agent *"what is the license status of the watermark server?"*. The [`ge
   "licensed": true,
   "source": "metered-keys",
   "consumption": { "quantity": 1234.5678, "credit": 9642.0 },
-  "server": { "name": "GroupDocs.Watermark.Mcp", "version": "26.9.0" },
-  "engine": { "name": "GroupDocs.Watermark", "version": "26.6.0" }
+  "server": { "name": "GroupDocs.Watermark.Mcp", "version": "26.12.1" },
+  "engine": { "name": "GroupDocs.Watermark", "version": "26.11.1" }
 }
 ```
 

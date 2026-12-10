@@ -7,7 +7,7 @@ description: "The add_watermark MCP tool adds a text watermark to a document wit
 keywords: add_watermark MCP tool, add CONFIDENTIAL watermark AI, watermark PDF agent, stamp text on document MCP
 productName: GroupDocs.Watermark MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

@@ -15,7 +15,7 @@ Everything needed to **install and run** the GroupDocs.Watermark MCP server on t
 
 | The .NET build at a glance | |
 |---|---|
-| Package | [`GroupDocs.Watermark.Mcp`](https://www.nuget.org/packages/GroupDocs.Watermark.Mcp) (current **26.9.0**) |
+| Package | [`GroupDocs.Watermark.Mcp`](https://www.nuget.org/packages/GroupDocs.Watermark.Mcp) (current **26.12.1**) |
 | One-command run | `dnx GroupDocs.Watermark.Mcp --yes` |
 | Container images | `ghcr.io/groupdocs-watermark/watermark-net-mcp` · `groupdocs/watermark-net-mcp` |
 | Prerequisites | [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) for the NuGet channel, or Docker |

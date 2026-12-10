@@ -7,7 +7,7 @@ description: "The get_document_info MCP tool returns file type, page count, and 
 keywords: get_document_info MCP, page count before watermarking, document structure check MCP, inspect file agent
 productName: GroupDocs.Watermark MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 

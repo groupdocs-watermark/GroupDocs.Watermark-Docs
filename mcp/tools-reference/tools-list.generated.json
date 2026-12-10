@@ -1,6 +1,6 @@
 {
-  "serverVersion": "26.9.0",
-  "capturedFrom": "GroupDocs.Watermark.Mcp@26.9.0",
+  "serverVersion": "26.12.1",
+  "capturedFrom": "GroupDocs.Watermark.Mcp@26.12.1",
   "tools": [
     {
       "name": "add_watermark",

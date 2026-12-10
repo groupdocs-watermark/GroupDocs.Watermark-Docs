@@ -97,5 +97,6 @@ Office and PDF tools can stamp their own format, by hand. Choose this server whe
 
 * [Quick start]({{< ref "watermark/mcp/getting-started/_index.md" >}}) · [Use cases]({{< ref "watermark/mcp/use-cases/_index.md" >}}) · [Troubleshooting & FAQ]({{< ref "watermark/mcp/troubleshooting-faq.md" >}})
 * GitHub: [server source](https://github.com/groupdocs-watermark/GroupDocs.Watermark.Mcp) · [installer](https://github.com/groupdocs/GroupDocs.Mcp.Installer) · [integration tests](https://github.com/groupdocs-watermark/GroupDocs.Watermark.Mcp.Tests)
-* [NuGet package](https://www.nuget.org/packages/GroupDocs.Watermark.Mcp) · [Docker image](https://github.com/orgs/groupdocs-watermark/packages/container/package/watermark-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-watermark/groupdocs-watermark-mcp)
+* [Product page](https://products.groupdocs.com/watermark/mcp/) · [NuGet package](https://www.nuget.org/packages/GroupDocs.Watermark.Mcp) · [Docker image](https://github.com/orgs/groupdocs-watermark/packages/container/package/watermark-net-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-watermark/groupdocs-watermark-mcp)
+* [Other GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/) — every server with its version, install command and links
 * Questions: [Watermark forum](https://forum.groupdocs.com/c/watermark/19)

@@ -7,7 +7,7 @@ description: "The remove_watermarks MCP tool removes watermarks from a document 
 keywords: remove_watermarks MCP tool, remove watermark from PDF AI, strip DRAFT watermark, clean watermarked document
 productName: GroupDocs.Watermark MCP Server
 generated: true
-serverVersion: 26.9.0
+serverVersion: 26.12.1
 toc: True
 ---
 
